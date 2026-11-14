@@ -27,6 +27,10 @@ registry: a release is a SemVer git tag plus a GitHub release.
 ## Rules
 
 - Every behaviour change of the hook comes with a case in `tests/test.sh`.
+- Change repo files with the Edit and Write tools, never `cat >`, `sed -i` or a heredoc through Bash: the command guard
+  denies them and every denial costs a turn. For a change in many files, Write a script and run it. Reasons:
+  [practices/agent-instructions.md](https://github.com/evocaslab/hq/blob/main/practices/agent-instructions.md).
+- Conformance: edit-rule-present
 - Fix shellcheck findings, do not silence them; a `disable` needs a reason comment.
 - Release: move `Unreleased` in `CHANGELOG.md` into a `## [X.Y.Z] - date` section, update the README `rev:`, land,
   wait for green CI, then `git tag -a vX.Y.Z -m vX.Y.Z` and push the tag. `.github/workflows/release.yml` creates the
