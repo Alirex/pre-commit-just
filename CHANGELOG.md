@@ -5,6 +5,13 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Repository history
+
+- Git history rewritten on 2026-11-28 to replace a personal commit e-mail: every commit SHA changed, and the tags
+  `v0.2.0` to `v0.2.2` keep their names but point at the rewritten commits. A `rev: v0.2.2` pin keeps working; a pin
+  to a commit SHA (`pre-commit autoupdate --freeze`) needs a new `autoupdate`. A clone from before that date needs
+  `git fetch --force --tags` and a reset of `main`.
+
 ## [0.2.2] - 2026-10-25
 
 ### Fixed
