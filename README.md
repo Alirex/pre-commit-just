@@ -20,6 +20,13 @@ fails the hook with the `just` error.
 Works the same with `pre-commit` and `prek`, on Linux and macOS (bash 3.2). In CI, install `just` first, for example
 `uv tool install rust-just`.
 
+## Use with AI agents
+
+The repo ships one agent skill, [skills/pre-commit-just/SKILL.md](skills/pre-commit-just/SKILL.md): the config lines
+to add and what each failure message means. It runs no scripts and fetches nothing. Copy the `skills/pre-commit-just`
+folder into your agent's skills directory (for Claude Code, `.claude/skills/`) to use it. The rules for agents that
+change this repo are in [AGENTS.md](AGENTS.md); the design is in [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Development
 
 ```bash
@@ -34,7 +41,8 @@ just             # all recipes
 
 This work is licensed under the ISC license, a copy of which can be found at [LICENSE.txt](LICENSE.txt).
 
-[just] itself is licensed under the CC0 license.
+[just] itself is licensed under the CC0 license. The brand artwork in `brand/` is CC-BY-4.0
+([brand book](docs/brand.md)).
 
 [just]: https://github.com/casey/just
 [pre-commit]: https://pre-commit.com
