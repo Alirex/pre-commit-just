@@ -5,6 +5,11 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- An agent skill in `skills/pre-commit-just/`, plus public-repo docs: brand kit, `ARCHITECTURE.md`, user stories, a
+  decision record and `dossier.yaml`. The hook itself is unchanged.
+
 ### Repository history
 
 - Git history rewritten on 2026-11-28 to replace a personal commit e-mail: every commit SHA changed, and the tags
