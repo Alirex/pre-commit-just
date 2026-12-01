@@ -1,6 +1,8 @@
 # Justfile Formatter for Pre-Commit
 
-[![CI](https://github.com/Alirex/pre-commit-just/actions/workflows/ci.yml/badge.svg)](https://github.com/Alirex/pre-commit-just/actions/workflows/ci.yml)
+[![CI](https://github.com/evocaslab/pre-commit-just/actions/workflows/ci.yml/badge.svg)](https://github.com/evocaslab/pre-commit-just/actions/workflows/ci.yml)
+
+Moved to evocaslab/pre-commit-just on 2026-12-01; the old URL redirects.
 
 A [pre-commit] / [prek] hook that runs `just --fmt` on every [just] file it finds and auto-fixes them: `justfile`,
 `.justfile`, `Justfile` and `*.just` modules. Files that need no change are left alone; a file `just` cannot parse
@@ -11,7 +13,7 @@ fails the hook with the `just` error.
 [just] must be on `PATH` (the hook fails with a message otherwise). Add to `.pre-commit-config.yaml`:
 
 ```yaml
-- repo: https://github.com/Alirex/pre-commit-just
+- repo: https://github.com/evocaslab/pre-commit-just
   rev: "v0.2.2"
   hooks:
     - id: format-justfile

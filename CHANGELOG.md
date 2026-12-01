@@ -39,7 +39,7 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 - First tagged version: the `format-justfile` hook.
 
-[Unreleased]: https://github.com/Alirex/pre-commit-just/compare/v0.2.2...HEAD
-[0.2.2]: https://github.com/Alirex/pre-commit-just/compare/v0.2.1...v0.2.2
-[0.2.1]: https://github.com/Alirex/pre-commit-just/compare/v0.2.0...v0.2.1
-[0.2.0]: https://github.com/Alirex/pre-commit-just/releases/tag/v0.2.0
+[Unreleased]: https://github.com/evocaslab/pre-commit-just/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/evocaslab/pre-commit-just/compare/v0.2.1...v0.2.2
+[0.2.1]: https://github.com/evocaslab/pre-commit-just/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/evocaslab/pre-commit-just/releases/tag/v0.2.0
