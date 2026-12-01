@@ -8,7 +8,7 @@ description: Add or fix the format-justfile pre-commit/prek hook from pre-commit
 Add it to `.pre-commit-config.yaml` (pin the newest tag from the GitHub releases page):
 
 ```yaml
-- repo: https://github.com/Alirex/pre-commit-just
+- repo: https://github.com/evocaslab/pre-commit-just
   rev: "v0.2.2"
   hooks:
     - id: format-justfile
